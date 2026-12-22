@@ -22,6 +22,20 @@
   <p>Have interest in AI and Competitive Programming.</p>
 </div>
 
+## 01 • Tentang Saya
+
+```json
+{
+ "nama": "Gian Danovan",
+  "peran": "Mahasiswa Computer Science",
+  "lokasi": "Indonesia",
+  "fokus": ["Java", "Web Development"],
+  "sedang_dipelajari": ["Algoritma", "Struktur Data"],
+  "motto": "Belajar sedikit demi sedikit lama lama semakin sedikit , konsisten",
+  "terbuka_untuk_kolaborasi": true
+}
+```
+
 ## 📫 Let's Connect!
 
 Feel free to reach out for collaborations, technical inquiries, or just a friendly chat!
