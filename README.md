@@ -49,6 +49,7 @@
   <img src="https://img.shields.io/badge/PHP-%23777BB4?style=flat&logo=php&logoColor=white" alt="PHP">
   <img src="https://img.shields.io/badge/PowerShell-%235391FE?style=flat" alt="PowerShell">
   <img src="https://img.shields.io/badge/Windows_Terminal-%234D4D4D?style=flat" alt="Windows Terminal">
+  <img src="https://img.shields.io/badge/Go-%2300ADD8?style=flat&logo=go&logoColor=white" alt="Go">
 </p>
 
 <p>
@@ -96,6 +97,7 @@
   <img src="https://img.shields.io/badge/Katalon-%2300B86B?style=flat" alt="Katalon">
   <img src="https://img.shields.io/badge/k6-%237D64FF?style=flat&logo=k6&logoColor=white" alt="k6">
   <img src="https://img.shields.io/badge/Swagger-%2385EA2D?style=flat&logo=swagger&logoColor=black" alt="Swagger">
+  <img src="https://img.shields.io/badge/Jupyter_Notebook-%23F37626?style=flat&logo=jupyter&logoColor=white" alt="Jupyter Notebook">
 </p>
 
 ## 📫 Let's Connect!
