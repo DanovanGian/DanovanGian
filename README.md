@@ -1,4 +1,4 @@
-<p align="center>
+<p align="center">
   <img src= "assets/header.svg" alt="Gian Danovan - Java &amp; Web Developer" width="100%">
 </p>
 
@@ -12,7 +12,7 @@
   <a href="https://www.linkedin.com/in/gian-danovan-489417298/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"></a>
   <a href="https://github.com/DanovanGian"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"></a>
   <br></br>
-  <a href="[https://leetcode.com/u/USERNAME/](https://leetcode.com/u/GianDanovan_/)"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>  
+  <a href="(https://leetcode.com/u/GianDanovan_/)"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>  
   <a href="https://www.hackerrank.com/profile/USERNAME"><img src="https://img.shields.io/badge/HackerRank-Profile-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank"></a>
 </p>
 
