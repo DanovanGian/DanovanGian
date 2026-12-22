@@ -36,6 +36,21 @@
 }
 ```
 
+## 02 • Tech Stack 
+<img src="https://img.shields.io/badge/HTML5-%23E34F26?style=flat&logo=HTML5&logoColor=white"> 
+<img src="https://img.shields.io/badge/HTML5-%23E34F26?style=flat&logo=HTML5&logoColor=white"> 
+<img src="https://img.shields.io/badge/HTML5-%23E34F26?style=flat&logo=HTML5&logoColor=white"> 
+<img src="https://img.shields.io/badge/HTML5-%23E34F26?style=flat&logo=HTML5&logoColor=white"> 
+<img src="https://img.shields.io/badge/HTML5-%23E34F26?style=flat&logo=HTML5&logoColor=white"> 
+<img src="https://img.shields.io/badge/HTML5-%23E34F26?style=flat&logo=HTML5&logoColor=white"> 
+<img src="https://img.shields.io/badge/HTML5-%23E34F26?style=flat&logo=HTML5&logoColor=white"> 
+<img src="https://img.shields.io/badge/HTML5-%23E34F26?style=flat&logo=HTML5&logoColor=white"> 
+<img src="https://img.shields.io/badge/HTML5-%23E34F26?style=flat&logo=HTML5&logoColor=white"> 
+<img src="https://img.shields.io/badge/HTML5-%23E34F26?style=flat&logo=HTML5&logoColor=white"> 
+<img src="https://img.shields.io/badge/HTML5-%23E34F26?style=flat&logo=HTML5&logoColor=white"> 
+<img src="https://img.shields.io/badge/HTML5-%23E34F26?style=flat&logo=HTML5&logoColor=white"> 
+<img src="https://img.shields.io/badge/HTML5-%23E34F26?style=flat&logo=HTML5&logoColor=white"> 
+
 ## 📫 Let's Connect!
 
 Feel free to reach out for collaborations, technical inquiries, or just a friendly chat!
