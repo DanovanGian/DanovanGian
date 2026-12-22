@@ -1,3 +1,7 @@
+<p align="cemter>
+  <img src="assets/header.svg" alt="Gian Danovan - Java &amp; Web Developer" width="100%">
+</p>
+
 <h1 align="center"><code>Kali@Danovan:~$ sudo update Gian_Danovan</code></h1>
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&pause=1000&color=00F722&background=FF000000&center=true&width=435&lines=Software+Engineer;Tech+Enthusiast;Distributed+System+;CI%2FCD;Cyber+Sec" alt="Typing SVG" />
