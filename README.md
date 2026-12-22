@@ -1,5 +1,5 @@
-<p align="cemter>
-  <img src="assets/header.svg" alt="Gian Danovan - Java &amp; Web Developer" width="100%">
+<p align="center>
+  <img src= "assets/header.svg" alt="Gian Danovan - Java &amp; Web Developer" width="100%">
 </p>
 
 <h1 align="center"><code>Kali@Danovan:~$ sudo update Gian_Danovan</code></h1>
